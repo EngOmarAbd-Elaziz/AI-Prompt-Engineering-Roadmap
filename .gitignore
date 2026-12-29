@@ -1,0 +1,19 @@
+# Recorded sessions and media
+RecordedSessions/
+*.mp4
+
+# Archives
+*.zip
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Temporary and generated files
+*.tmp
+*.temp
+*.log
+.DS_Store
+Thumbs.db

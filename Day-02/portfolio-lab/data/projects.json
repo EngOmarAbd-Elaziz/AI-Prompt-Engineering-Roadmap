@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Project One",
+    "description": "A brief description of what this project does and the problem it solves.",
+    "tags": ["HTML", "CSS", "JavaScript"],
+    "liveUrl": "#",
+    "repoUrl": "#"
+  },
+  {
+    "title": "Project Two",
+    "description": "A brief description of what this project does and the problem it solves.",
+    "tags": ["Responsive", "UI"],
+    "liveUrl": "#",
+    "repoUrl": "#"
+  },
+  {
+    "title": "Project Three",
+    "description": "A brief description of what this project does and the problem it solves.",
+    "tags": ["API", "JavaScript"],
+    "liveUrl": "#",
+    "repoUrl": "#"
+  }
+]
